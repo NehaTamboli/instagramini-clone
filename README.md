@@ -1,0 +1,1 @@
+Instagram Mini Clone is a backend project built using Node.js, Express, and MongoDB. It includes core features such as user signup and login with JWT authentication, creating posts, liking and commenting on posts, and following other users. The project focuses on backend logic and REST APIs similar to Instagram’s basic functionality.
