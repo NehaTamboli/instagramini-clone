@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="login-box">
+      <h1>Welcome</h1>
+
+      <!-- Login Form -->
+      <div id="login">
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button class="main-btn" onclick="login()">Login</button>
+
+        <div class="action-row">
+          <button class="side-btn" onclick="openForgot()">Forgot Password</button>
+          <button class="side-btn" onclick="openSignUp()">Sign Up</button>
+        </div>
+      </div>
+
+      <!-- Forgot Password Form -->
+      <div id="forgot" class="tabcontent" style="display:none;">
+        <input type="email" id="forgotEmail" placeholder="Enter your email">
+        <button class="main-btn" onclick="forgotPassword()">Reset Password</button>
+        <button class="side-btn" onclick="backToLogin()">Back to Login</button>
+      </div>
+
+      <!-- Sign Up Form -->
+      <div id="signup" class="tabcontent" style="display:none;">
+        <input type="text" id="signupUsername" placeholder="Username">
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <button class="main-btn" onclick="signup()">Sign Up</button>
+        <button class="side-btn" onclick="backToLogin()">Back to Login</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background:#ffffff; font-family:Arial, sans-serif; margin:0;">
+
+  <!-- TOP BAR -->
+  <div style="
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffd6e7;
+    padding:15px 25px;
+    border-bottom:1px solid #f1b3cc;
+    position:sticky;
+    top:0;
+    z-index:100;
+  ">
+    <div></div>
+    <h2 style="margin:0;color:#5a2a3c; text-align:center; flex:1;">Home</h2>
+    <button onclick="logout()" style="
+      background:#ff8fb1;
+      border:none;
+      padding:8px 14px;
+      color:white;
+      border-radius:8px;
+      cursor:pointer;
+    ">Logout</button>
+  </div>
+
+  <!-- POST TAB -->
+  <div style="
+    max-width:600px;
+    margin:15px auto;
+    display:flex;
+    justify-content:center;
+  ">
+    <button onclick="togglePost()" style="
+      background:#ff8fb1;
+      border:none;
+      padding:10px 20px;
+      color:white;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:bold;
+    ">Create Post</button>
+  </div>
+
+  <!-- CREATE POST BOX -->
+  <div id="postBox" style="
+    display:none;
+    max-width:450px;
+    margin:15px auto;
+    background:#ffe4ef;
+    padding:20px;
+    border-radius:15px;
+  ">
+    <input id="image" placeholder="Image URL" style="
+      width:100%; padding:10px; margin-bottom:10px; border-radius:8px; border:1px solid #f1b3cc;
+    ">
+    <input id="caption" placeholder="Caption" style="
+      width:100%; padding:10px; margin-bottom:10px; border-radius:8px; border:1px solid #f1b3cc;
+    ">
+    <button onclick="createPost()" style="
+      width:100%;
+      background:#ff8fb1;
+      border:none;
+      padding:10px;
+      color:white;
+      border-radius:10px;
+      font-weight:bold;
+    ">Post</button>
+  </div>
+
+  <!-- FEED -->
+  <div id="feed" style="
+    max-width:600px;
+    margin:20px auto;
+  "></div>
+
+  <script src="script.js"></script>
+
+  <script>
+    function togglePost() {
+      const box = document.getElementById("postBox");
+      box.style.display = box.style.display === "none" ? "block" : "none";
+    }
+
+    loadFeed();
+  </script>
+</body>
+</html>
